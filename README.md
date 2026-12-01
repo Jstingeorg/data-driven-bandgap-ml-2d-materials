@@ -1,4 +1,4 @@
-# physics-informed-bandgap-ml-2d-materials
+# data-driven-bandgap-ml-2d-materials
 
 ## Overview
 This project develops a **physics-informed machine learning framework** for predicting
